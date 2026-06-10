@@ -137,7 +137,7 @@ API reference is also available on pkg.go.dev:
 
 This project follows Semantic Versioning.
 
-See [`CHANGELOG.md`](./CHANGELOG.md) for release history and breaking changes.
+See [`CHANGELOG.md`](CHANGELOG.md) for release history and breaking changes.
 
 ---
 
@@ -153,7 +153,7 @@ Please read [`CONTRIBUTING.md`](./CONTRIBUTING.md) before submitting pull reques
 
 This project follows a Code of Conduct.
 
-Please read [`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md) before contributing or participating in discussions.
+Please read [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) before contributing or participating in discussions.
 
 ---
 
