@@ -111,7 +111,7 @@ The active PostgreSQL connection uses the PostgreSQL query variant.
 
 Full package documentation, guides, and examples are available at:
 
-[https://netlife.guru/docs/go/postgres](https://netlife.guru/docs/go/postgres)
+[https://netlife.guru/docs/go/db/getting-started/installation#postgresql](https://netlife.guru/docs/go/db/getting-started/installation#postgresql)
 
 Shared database layer documentation:
 
