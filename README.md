@@ -111,11 +111,11 @@ The active PostgreSQL connection uses the PostgreSQL query variant.
 
 Full package documentation, guides, and examples are available at:
 
-[https://netlife.guru/docs/go/db/getting-started/installation#postgresql](https://netlife.guru/docs/go/db/getting-started/installation#postgresql)
+[https://dev.netlife.guru/docs/go/db/getting-started/installation#postgresql](https://dev.netlife.guru/docs/go/db/getting-started/installation#postgresql)
 
 Shared database layer documentation:
 
-[https://netlife.guru/docs/go/db](https://netlife.guru/docs/go/db)
+[https://dev.netlife.guru/docs/go/db](https://dev.netlife.guru/docs/go/db)
 
 API reference is also available on pkg.go.dev:
 
@@ -159,9 +159,9 @@ Please read [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) before contributing or pa
 
 ## Author
 
-Created and maintained by [NetLife Guru s.r.o.](https://netlife.guru)
+Created and maintained by [NetLife Guru s.r.o.](https://dev.netlife.guru)
 
-- Documentation: [https://netlife.guru/docs/go/postgres](https://netlife.guru/docs/go/postgres)
+- Documentation: [https://dev.netlife.guru/docs/go/postgres](https://dev.netlife.guru/docs/go/postgres)
 - GitHub: [https://github.com/netlifeguru](https://github.com/netlifeguru)
 - Contact: [info@netlife.guru](mailto:info@netlife.guru)
 
